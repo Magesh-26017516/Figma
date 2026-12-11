@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:25-11-2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
@@ -33,7 +33,7 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -435,9 +435,13 @@ function registerEvent(event) {
 
 </body>
 </html>
+```
+
 ## OUTPUT:
 <img width="1600" height="773" alt="WhatsApp Image 2026-12-11 at 9 52 14 AM" src="https://github.com/user-attachments/assets/aa4040a5-04e8-40ac-888b-93f13e86ba99" />
 
+## RESULT:
+Thus, the event registration web application was successfully designed, developed, and deployed. The application provides a user-friendly interface that allows participants to view event details, enter their personal information, and register for events online. The registration details are collected and stored successfully, making the registration process simple, efficient, and convenient.
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
